@@ -1,0 +1,18 @@
+{
+  "name": "Drawing Set Font",
+  "description": "Fuente personalizada Drawing Set para Revenge",
+  "version": "1.0",
+  "authors": [
+    {
+      "name": "mabel"
+    }
+  ],
+  "main": {
+    "ggsans-Normal": "https://github.com/bobcrfttiane-mabel/discord-font/raw/refs/heads/main/Drawing%20Set.otf",
+    "ggsans-Medium": "https://github.com/bobcrfttiane-mabel/discord-font/raw/refs/heads/main/Drawing%20Set.otf",
+    "ggsans-Bold": "https://github.com/bobcrfttiane-mabel/discord-font/raw/refs/heads/main/Drawing%20Set.otf",
+    "ggsans-Semibold": "https://github.com/bobcrfttiane-mabel/discord-font/raw/refs/heads/main/Drawing%20Set.otf",
+    "NotoSans-Normal": "https://github.com/bobcrfttiane-mabel/discord-font/raw/refs/heads/main/Drawing%20Set.otf"
+  },
+  "spec": 1
+}
